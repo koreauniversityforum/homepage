@@ -106,3 +106,17 @@ export const DONATION = {
   mark: "/shinhan-mark.png",
   markColor: "#0046ff",
 };
+
+/* 첫 화면 팝업. on 을 false 로 두면 뜨지 않는다.
+   다른 글로 바꿀 때는 id 도 바꿔야 「오늘 하루 보지 않기」를 누른 사람에게 새 글이 뜬다.
+   until(YYYY-MM-DD)을 넣으면 그날까지만 뜬다. 비우면 계속 뜬다. */
+export const POPUP = {
+  on: true,
+  id: "statement-20261212",
+  title: "조희대 대법원장 탄핵소추 가결에 대한 한국대학생포럼의 입장",
+  image: "/media/statement-20261212.png",
+  width: 1620,
+  height: 7029,
+  alt: "대법원장의 책임은 물어야 한다. 그러나 이번 탄핵소추로는 그 책임을 물을 수 없다. 조희대 대법원장 탄핵소추 가결에 대한 한국대학생포럼의 입장 전문. 2026년 12월 12일 한국대학생포럼.",
+  until: "",
+};
