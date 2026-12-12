@@ -117,6 +117,10 @@ export const POPUP = {
   image: "/media/statement-20261212.png",
   width: 1620,
   height: 7029,
+  /* 폰(폭 620px 이하)에서는 글자가 큰 좁은 판을 보여 준다 */
+  imageMobile: "/media/statement-20261212-m.png",
+  widthMobile: 1200,
+  heightMobile: 13958,
   alt: "대법원장의 책임은 물어야 한다. 그러나 이번 탄핵소추로는 그 책임을 물을 수 없다. 조희대 대법원장 탄핵소추 가결에 대한 한국대학생포럼의 입장 전문. 2026년 12월 12일 한국대학생포럼.",
   until: "",
 };
