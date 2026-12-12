@@ -11,6 +11,7 @@ import NewbodaeRow from "@/components/NewbodaeRow";
 import ClubFilter from "@/components/ClubFilter";
 import EventBoard from "@/components/EventBoard";
 import Board from "@/components/Board";
+import NoticePopup from "@/components/NoticePopup";
 import IgGlyph from "@/components/IgGlyph";
 import { ABOUT_MORE, INSTAGRAM, JOIN_FORM } from "@/lib/site";
 import { getPosts, pickNotice, firstImage, fmtDate, excerpt } from "@/lib/posts";
@@ -233,6 +234,7 @@ export default function Home() {
       </section>
 
       <SiteFooter />
+      <NoticePopup />
     </main>
   );
 }
