@@ -62,7 +62,10 @@ export default function NoticePopup() {
           </button>
         </div>
         <div className="popup-scroll">
-          <img src={POPUP.image} alt={POPUP.alt} width={POPUP.width} height={POPUP.height} />
+          {/* 폰에서는 글자가 작다 - 누르면 원본을 새 탭으로 열어 확대해 읽는다 */}
+          <a href={POPUP.image} target="_blank" rel="noopener" aria-label="성명 전문 그림을 새 탭에서 크게 보기">
+            <img src={POPUP.image} alt={POPUP.alt} width={POPUP.width} height={POPUP.height} />
+          </a>
         </div>
         <div className="popup-foot">
           <button type="button" onClick={hideToday}>
