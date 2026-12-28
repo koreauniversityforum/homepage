@@ -112,15 +112,15 @@ export const DONATION = {
    until(YYYY-MM-DD)을 넣으면 그날까지만 뜬다. 비우면 계속 뜬다. */
 export const POPUP = {
   on: true,
-  id: "statement-20261212",
-  title: "조희대 대법원장 탄핵소추 가결에 대한 한국대학생포럼의 입장",
-  image: "/media/statement-20261212.png",
-  width: 1620,
-  height: 7029,
+  id: "statement-20261228",
+  title: "인천대학교 유담 교수 임용 유지 결정에 대한 한국대학생포럼의 입장",
+  image: "/media/statement-20261228.png",
+  width: 2160,
+  height: 2700,
   /* 폰(폭 620px 이하)에서는 글자가 큰 좁은 판을 보여 준다 */
-  imageMobile: "/media/statement-20261212-m.png",
+  imageMobile: "/media/statement-20261228-m.png",
   widthMobile: 1200,
-  heightMobile: 13958,
-  alt: "대법원장의 책임은 물어야 한다. 그러나 이번 탄핵소추로는 그 책임을 물을 수 없다. 조희대 대법원장 탄핵소추 가결에 대한 한국대학생포럼의 입장 전문. 2026년 12월 12일 한국대학생포럼.",
-  until: "2026-12-21",
+  heightMobile: 7374,
+  alt: "우리는 진영에 분노하지 않는다. 우리가 분노하는 것은 빼앗긴 기회이다. 인천대학교 유담 교수 임용 유지 결정에 대한 한국대학생포럼의 입장 전문. 2026년 12월 28일 한국대학생포럼.",
+  until: "2027-01-09",
 };
