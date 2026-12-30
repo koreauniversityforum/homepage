@@ -7,7 +7,7 @@
   },
   "events": [
     {
-      "id": "assembly-1000057445098",
+      "id": "assembly-1000057466049",
       "title": "소년사법제도 개선을 위한 정책토론회",
       "date": "2026-12-30",
       "time": "09:30~12:00",
@@ -18,18 +18,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445101",
-      "title": "디지털의료·건강지원기기, 왜 통계가 필요한가?",
-      "date": "2026-12-30",
-      "time": "10:00",
-      "place": "의원회관 제2소회의실",
-      "organizer": "송기헌 의원실, 국회 K-헬스케어·웰다잉 포럼",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057445099",
+      "id": "assembly-1000057466050",
       "title": "시국선언 대학생들에게 법치회복 해결책을 묻다",
       "date": "2026-12-30",
       "time": "10:00",
@@ -40,7 +29,18 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445100",
+      "id": "assembly-1000057466052",
+      "title": "디지털의료·건강지원기기, 왜 통계가 필요한가?",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "place": "의원회관 제2소회의실",
+      "organizer": "송기헌 의원실, 국회 K-헬스케어·웰다잉 포럼",
+      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
+      "source": "assembly",
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
+    },
+    {
+      "id": "assembly-1000057466051",
       "title": "한국인 식사가이드 무엇이 문제인가: 제16차 K-바이오헬스 포럼",
       "date": "2026-12-30",
       "time": "13:30~16:00",
@@ -51,7 +51,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445097",
+      "id": "assembly-1000057466048",
       "title": "급변하는 농업 환경 속, 농업전문언론의 역할과 미래",
       "date": "2026-12-30",
       "time": "14:00~16:20",
@@ -62,7 +62,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445096",
+      "id": "assembly-1000057466047",
       "title": "한국 전통시장 유네스코 세계유산 등재 추진단 출범식",
       "date": "2026-12-31",
       "time": "13:30",
@@ -73,7 +73,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445095",
+      "id": "assembly-1000057466046",
       "title": "국가 희귀질환 진단·치료 컨트롤타워 구축, 어떻게 할 것인가?",
       "date": "2026-12-31",
       "time": "15:00~17:30",
@@ -84,7 +84,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445093",
+      "id": "assembly-1000057466044",
       "title": "광장이 지켜낸 민주주의, 어디로 가고 있나?",
       "date": "2027-01-05",
       "time": "10:00",
@@ -95,7 +95,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445092",
+      "id": "assembly-1000057466043",
       "title": "전시작전권 환수와 전략적 유연성 대응 방안",
       "date": "2027-01-05",
       "time": "13:00",
@@ -106,7 +106,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445094",
+      "id": "assembly-1000057466045",
       "title": "제1회 대한민국 엽산인식주간 대회",
       "date": "2027-01-05",
       "time": "14:00",
@@ -117,7 +117,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057445091",
+      "id": "assembly-1000057466042",
       "title": "재생에너지 이격거리 폐지",
       "date": "2027-01-06",
       "time": "14:00",
@@ -128,5 +128,5 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270106&endDate=20270106&searchGubun=search"
     }
   ],
-  "updated": "2026-12-30T15:12:28.795Z"
+  "updated": "2026-12-30T21:25:24.802Z"
 }
