@@ -2,78 +2,12 @@
   "_안내": "대한민국 국회 홈페이지 공개 일정 중 국회행사(토론회·세미나·포럼 등)를 자동 수집합니다. 직접 편집하지 마세요.",
   "source": "https://www.assembly.go.kr/portal/na/agenda/agendaSchl.do?menuNo=600015",
   "range": {
-    "from": "2026-12-29",
-    "to": "2027-02-13"
+    "from": "2026-12-30",
+    "to": "2027-02-14"
   },
   "events": [
     {
-      "id": "assembly-1000057444560",
-      "title": "게임산업의 미래, 현장의 목소리를 듣겠습니다!",
-      "date": "2026-12-29",
-      "time": "10:00",
-      "place": "의원회관 제4간담회의실(204호)",
-      "organizer": "김승수 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057444558",
-      "title": "원내5당 초청 헌법 전문가 좌담회",
-      "date": "2026-12-29",
-      "time": "10:00",
-      "place": "의원회관 신관 제1세미나실",
-      "organizer": "양부남 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057444557",
-      "title": "2027 급변하는 국제 정세와 한국의 외교안보 전략: 이재명 정부 집권 3년차 핵심과제",
-      "date": "2026-12-29",
-      "time": "10:00",
-      "place": "기타 : 국회 당대표 회의실",
-      "organizer": "박정 의원실, 더불어민주당 외교안보통일자문회의, 민주연구원",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057444556",
-      "title": "대한민국 섬유패션산업, 대전환과 미래 정책세미나",
-      "date": "2026-12-29",
-      "time": "10:00~12:00",
-      "place": "의원회관 제2소회의실",
-      "organizer": "곽상언·송재봉 의원실, (재)섬유패션정책연구원",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057444559",
-      "title": "문화예술강국 실천 세미나 및 제33회 전국예술대회",
-      "date": "2026-12-29",
-      "time": "14:00",
-      "place": "의원회관 제2소회의실",
-      "organizer": "김기표 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057444555",
-      "title": "구급 현장에서 국민의 생명을 지키기위한 긴급 토론회",
-      "date": "2026-12-29",
-      "time": "14:00",
-      "place": "의원회관 제5간담회의실(208호)",
-      "organizer": "김윤·이수근·이소희·주호영·임호선·김영배·이광희·박정현 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261229&endDate=20261229&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057444551",
+      "id": "assembly-1000057445098",
       "title": "소년사법제도 개선을 위한 정책토론회",
       "date": "2026-12-30",
       "time": "09:30~12:00",
@@ -84,7 +18,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444554",
+      "id": "assembly-1000057445101",
       "title": "디지털의료·건강지원기기, 왜 통계가 필요한가?",
       "date": "2026-12-30",
       "time": "10:00",
@@ -95,7 +29,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444552",
+      "id": "assembly-1000057445099",
       "title": "시국선언 대학생들에게 법치회복 해결책을 묻다",
       "date": "2026-12-30",
       "time": "10:00",
@@ -106,7 +40,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444553",
+      "id": "assembly-1000057445100",
       "title": "한국인 식사가이드 무엇이 문제인가: 제16차 K-바이오헬스 포럼",
       "date": "2026-12-30",
       "time": "13:30~16:00",
@@ -117,7 +51,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444550",
+      "id": "assembly-1000057445097",
       "title": "급변하는 농업 환경 속, 농업전문언론의 역할과 미래",
       "date": "2026-12-30",
       "time": "14:00~16:20",
@@ -128,7 +62,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261230&endDate=20261230&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444549",
+      "id": "assembly-1000057445096",
       "title": "한국 전통시장 유네스코 세계유산 등재 추진단 출범식",
       "date": "2026-12-31",
       "time": "13:30",
@@ -139,7 +73,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444548",
+      "id": "assembly-1000057445095",
       "title": "국가 희귀질환 진단·치료 컨트롤타워 구축, 어떻게 할 것인가?",
       "date": "2026-12-31",
       "time": "15:00~17:30",
@@ -150,7 +84,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444547",
+      "id": "assembly-1000057445093",
       "title": "광장이 지켜낸 민주주의, 어디로 가고 있나?",
       "date": "2027-01-05",
       "time": "10:00",
@@ -161,7 +95,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444546",
+      "id": "assembly-1000057445092",
       "title": "전시작전권 환수와 전략적 유연성 대응 방안",
       "date": "2027-01-05",
       "time": "13:00",
@@ -172,7 +106,18 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057444545",
+      "id": "assembly-1000057445094",
+      "title": "제1회 대한민국 엽산인식주간 대회",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "place": "의원회관 제3간담회의실(203호)",
+      "organizer": "서영석·박용갑·서미화 의원실",
+      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
+      "source": "assembly",
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
+    },
+    {
+      "id": "assembly-1000057445091",
       "title": "재생에너지 이격거리 폐지",
       "date": "2027-01-06",
       "time": "14:00",
@@ -183,5 +128,5 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270106&endDate=20270106&searchGubun=search"
     }
   ],
-  "updated": "2026-12-30T06:30:34.130Z"
+  "updated": "2026-12-30T15:12:28.795Z"
 }
