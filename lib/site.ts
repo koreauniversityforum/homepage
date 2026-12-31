@@ -107,20 +107,36 @@ export const DONATION = {
   markColor: "#0046ff",
 };
 
-/* 첫 화면 팝업. on 을 false 로 두면 뜨지 않는다.
-   다른 글로 바꿀 때는 id 도 바꿔야 「오늘 하루 보지 않기」를 누른 사람에게 새 글이 뜬다.
+/* 첫 화면 팝업. 여러 장을 넣으면 옆으로 넘겨 본다. 위에 적은 것이 먼저 뜬다.
+   on 을 false 로 두면 그 장은 뜨지 않는다.
+   새 글은 id 를 새로 지어야 「오늘 하루 보지 않기」를 누른 사람에게도 다시 뜬다.
    until(YYYY-MM-DD)을 넣으면 그날까지만 뜬다. 비우면 계속 뜬다. */
-export const POPUP = {
-  on: true,
-  id: "statement-20261231",
-  title: "한국은행 노동조합의 세종 이전 반대에 대한 한국대학생포럼의 입장",
-  image: "/media/statement-20261231.png",
-  width: 2160,
-  height: 2700,
-  /* 폰(폭 620px 이하)에서는 글자가 큰 좁은 판을 보여 준다 */
-  imageMobile: "/media/statement-20261231-m.png",
-  widthMobile: 1200,
-  heightMobile: 4998,
-  alt: "서울로 올라온 청년에게는 침묵하더니 세종으로 가라는 말에는 삭발하는가. 한국은행 노동조합의 세종 이전 반대에 대한 한국대학생포럼의 입장 전문. 2026년 12월 31일 한국대학생포럼.",
-  until: "2027-01-12",
-};
+export const POPUPS = [
+  {
+    on: true,
+    id: "statement-20261231",
+    title: "한국은행 노동조합의 세종 이전 반대에 대한 한국대학생포럼의 입장",
+    image: "/media/statement-20261231.png",
+    width: 2160,
+    height: 2700,
+    /* 폰(폭 620px 이하)에서는 글자가 큰 좁은 판을 보여 준다 */
+    imageMobile: "/media/statement-20261231-m.png",
+    widthMobile: 1200,
+    heightMobile: 4998,
+    alt: "서울로 올라온 청년에게는 침묵하더니 세종으로 가라는 말에는 삭발하는가. 한국은행 노동조합의 세종 이전 반대에 대한 한국대학생포럼의 입장 전문. 2026년 12월 31일 한국대학생포럼.",
+    until: "2027-01-12",
+  },
+  {
+    on: true,
+    id: "statement-20261228",
+    title: "인천대학교 유담 교수 임용 유지 결정에 대한 한국대학생포럼의 입장",
+    image: "/media/statement-20261228.png",
+    width: 2160,
+    height: 2700,
+    imageMobile: "/media/statement-20261228-m.png",
+    widthMobile: 1200,
+    heightMobile: 7374,
+    alt: "우리는 진영에 분노하지 않는다. 우리가 분노하는 것은 빼앗긴 기회이다. 인천대학교 유담 교수 임용 유지 결정에 대한 한국대학생포럼의 입장 전문. 2026년 12월 28일 한국대학생포럼.",
+    until: "2027-01-09",
+  },
+];

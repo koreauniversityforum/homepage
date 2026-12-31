@@ -564,11 +564,22 @@ body,button,input,textarea,select{word-break:keep-all;overflow-wrap:anywhere}
 .popup-head strong{font-size:14px;line-height:1.45;letter-spacing:-.02em;word-break:keep-all}
 .popup-x{flex:none;width:40px;height:40px;border:0;border-radius:50%;display:grid;place-items:center;background:transparent;color:var(--ink);cursor:pointer}
 .popup-x:hover{background:var(--sky)}
-.popup-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;background:white}
-.popup-scroll img{display:block;width:100%;height:auto}
-.popup-foot{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
+.popup-stage{flex:1;min-height:0;position:relative;display:flex;background:white}
+.popup-track{flex:1;min-width:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.popup-track::-webkit-scrollbar{display:none}
+.popup-slide{flex:0 0 100%;min-width:0;overflow-y:auto;overscroll-behavior:contain;scroll-snap-align:start;scroll-snap-stop:always}
+.popup-slide img{display:block;width:100%;height:auto}
+.popup-nav{position:absolute;top:50%;width:44px;height:44px;margin-top:-22px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.96);color:var(--ink);box-shadow:0 8px 22px rgba(10,25,50,.18);cursor:pointer}
+.popup-nav.prev{left:12px}.popup-nav.next{right:24px}
+.popup-nav:hover{background:var(--sky)}
+.popup-dots{display:flex;align-items:center;gap:8px}
+.popup-foot .popup-dots button{min-height:0;width:8px;height:8px;padding:0;border-radius:50%;background:#c6d0dc}
+.popup-foot .popup-dots button.on{background:var(--ink)}
+.popup-foot .popup-dots button:hover{background:var(--blue)}
+.popup-dots span{margin-left:4px;color:var(--muted);font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.popup-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
 .popup-foot button{min-height:44px;padding:0 16px;border:0;border-radius:12px;background:transparent;color:var(--muted);font-size:13px;font-weight:700;cursor:pointer}
 .popup-foot button:hover{background:var(--sky)}
 .popup-foot .popup-close{background:var(--ink);color:white}
 .popup-foot .popup-close:hover{background:var(--ink)}
-@media(max-width:620px){.popup-back{padding:12px}.popup-box{max-height:calc(100dvh - 24px);border-radius:14px}.popup-head strong{font-size:13px}}
+@media(max-width:620px){.popup-back{padding:12px}.popup-box{max-height:calc(100dvh - 24px);border-radius:14px}.popup-head strong{font-size:13px}.popup-nav{width:40px;height:40px;margin-top:-20px}.popup-nav.prev{left:8px}.popup-nav.next{right:8px}.popup-foot button{padding:0 10px}}
