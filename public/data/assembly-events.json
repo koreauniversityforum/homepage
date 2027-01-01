@@ -2,34 +2,12 @@
   "_안내": "대한민국 국회 홈페이지 공개 일정 중 국회행사(토론회·세미나·포럼 등)를 자동 수집합니다. 직접 편집하지 마세요.",
   "source": "https://www.assembly.go.kr/portal/na/agenda/agendaSchl.do?menuNo=600015",
   "range": {
-    "from": "2026-12-31",
-    "to": "2027-02-15"
+    "from": "2027-01-01",
+    "to": "2027-02-16"
   },
   "events": [
     {
-      "id": "assembly-1000057488553",
-      "title": "한국 전통시장 유네스코 세계유산 등재 추진단 출범식",
-      "date": "2026-12-31",
-      "time": "13:30",
-      "place": "기타 : 더불어민주당 정책위회의실 국회의원회관 306호",
-      "organizer": "오세희·이훈기·이광재·이재정·권칠승·장철민·허성무·김준혁·강경숙 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057488552",
-      "title": "국가 희귀질환 진단·치료 컨트롤타워 구축, 어떻게 할 것인가?",
-      "date": "2026-12-31",
-      "time": "15:00~17:30",
-      "place": "의원회관 신관 제3세미나실",
-      "organizer": "김윤·정태호·맹성규·박정·백혜련·서삼석·소병훈·송기헌·어기구·조승래·김현·이수진·임호선·김성원·김선민·백선희 의원실  등",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20261231&endDate=20261231&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057488548",
+      "id": "assembly-1000057507999",
       "title": "광장이 지켜낸 민주주의, 어디로 가고 있나?",
       "date": "2027-01-05",
       "time": "10:00",
@@ -40,7 +18,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057488547",
+      "id": "assembly-1000057507998",
       "title": "전시작전권 환수와 전략적 유연성 대응 방안",
       "date": "2027-01-05",
       "time": "13:00",
@@ -51,29 +29,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057488550",
-      "title": "공정한 가맹거래 질서 확립을 위한 가맹사업법 개정 방향과 과제",
-      "date": "2027-01-05",
-      "time": "14:00",
-      "place": "의원회관 제2간담회의실(202호)",
-      "organizer": "정진욱·민병덕·박민규·박희승·송재봉·이강일 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057488551",
-      "title": "제1회 대한민국 엽산인식주간 대회",
-      "date": "2027-01-05",
-      "time": "14:00",
-      "place": "의원회관 제3간담회의실(203호)",
-      "organizer": "서영석·박용갑·서미화 의원실",
-      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
-      "source": "assembly",
-      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
-    },
-    {
-      "id": "assembly-1000057488549",
+      "id": "assembly-1000057508000",
       "title": "토마토바이러스, 어떻게 막을 것인가",
       "date": "2027-01-05",
       "time": "14:00",
@@ -84,7 +40,29 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057488546",
+      "id": "assembly-1000057508001",
+      "title": "공정한 가맹거래 질서 확립을 위한 가맹사업법 개정 방향과 과제",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "place": "의원회관 제2간담회의실(202호)",
+      "organizer": "정진욱·민병덕·박민규·박희승·송재봉·이강일 의원실",
+      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
+      "source": "assembly",
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
+    },
+    {
+      "id": "assembly-1000057508002",
+      "title": "제1회 대한민국 엽산인식주간 대회",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "place": "의원회관 제3간담회의실(203호)",
+      "organizer": "서영석·박용갑·서미화 의원실",
+      "note": "국회에서 공개한 토론회·세미나·포럼 등 의원실 행사 일정입니다.",
+      "source": "assembly",
+      "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
+    },
+    {
+      "id": "assembly-1000057507997",
       "title": "재생에너지 이격거리 폐지",
       "date": "2027-01-06",
       "time": "14:00",
@@ -95,7 +73,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270106&endDate=20270106&searchGubun=search"
     },
     {
-      "id": "assembly-1000057488545",
+      "id": "assembly-1000057507996",
       "title": "노후 공동주택의 지속가능한 관리와 장기수선충당금 제도혁신",
       "date": "2027-01-07",
       "time": "10:00",
@@ -106,7 +84,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search"
     },
     {
-      "id": "assembly-1000057488544",
+      "id": "assembly-1000057507995",
       "title": "재외동포 디아스포라 통합 플랫폼 구축을 위한 정책세미나",
       "date": "2027-01-07",
       "time": "14:00~16:00",
@@ -117,5 +95,5 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search"
     }
   ],
-  "updated": "2027-01-01T08:21:35.446Z"
+  "updated": "2027-01-01T17:26:19.352Z"
 }
