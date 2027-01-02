@@ -2,12 +2,12 @@
   "_안내": "대한민국 국회 홈페이지 공개 일정 중 국회행사(토론회·세미나·포럼 등)를 자동 수집합니다. 직접 편집하지 마세요.",
   "source": "https://www.assembly.go.kr/portal/na/agenda/agendaSchl.do?menuNo=600015",
   "range": {
-    "from": "2027-01-01",
-    "to": "2027-02-16"
+    "from": "2027-01-02",
+    "to": "2027-02-17"
   },
   "events": [
     {
-      "id": "assembly-1000057508710",
+      "id": "assembly-1000057527703",
       "title": "남인순 국회부의장 직속 K-민주주의 정치개혁 자문위원회 연속토론회 총4회: 정치가 이렇게 느려서야 04 해외 사례",
       "date": "2027-01-04",
       "time": "20:00",
@@ -18,7 +18,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270104&endDate=20270104&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508706",
+      "id": "assembly-1000057527699",
       "title": "광장이 지켜낸 민주주의, 어디로 가고 있나?",
       "date": "2027-01-05",
       "time": "10:00",
@@ -29,7 +29,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508705",
+      "id": "assembly-1000057527698",
       "title": "전시작전권 환수와 전략적 유연성 대응 방안",
       "date": "2027-01-05",
       "time": "13:00",
@@ -40,7 +40,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508709",
+      "id": "assembly-1000057527702",
       "title": "제1회 대한민국 엽산인식주간 대회",
       "date": "2027-01-05",
       "time": "14:00",
@@ -51,7 +51,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508707",
+      "id": "assembly-1000057527700",
       "title": "토마토바이러스, 어떻게 막을 것인가",
       "date": "2027-01-05",
       "time": "14:00",
@@ -62,7 +62,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508708",
+      "id": "assembly-1000057527701",
       "title": "공정한 가맹거래 질서 확립을 위한 가맹사업법 개정 방향과 과제",
       "date": "2027-01-05",
       "time": "14:00",
@@ -73,7 +73,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270105&endDate=20270105&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508704",
+      "id": "assembly-1000057527697",
       "title": "재생에너지 이격거리 폐지",
       "date": "2027-01-06",
       "time": "14:00",
@@ -84,7 +84,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270106&endDate=20270106&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508703",
+      "id": "assembly-1000057527696",
       "title": "노후 공동주택의 지속가능한 관리와 장기수선충당금 제도혁신",
       "date": "2027-01-07",
       "time": "10:00",
@@ -95,7 +95,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508700",
+      "id": "assembly-1000057527693",
       "title": "현행 동물등록제의 한계와 개선방안 모색",
       "date": "2027-01-07",
       "time": "14:00~15:30",
@@ -106,7 +106,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508702",
+      "id": "assembly-1000057527695",
       "title": "재외동포 디아스포라 통합 플랫폼 구축을 위한 정책세미나",
       "date": "2027-01-07",
       "time": "14:00~16:00",
@@ -117,7 +117,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508701",
+      "id": "assembly-1000057527694",
       "title": "AI시대 인간존엄 목소리를 법으로 지키다",
       "date": "2027-01-07",
       "time": "14:00~17:00",
@@ -128,7 +128,7 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270107&endDate=20270107&searchGubun=search"
     },
     {
-      "id": "assembly-1000057508699",
+      "id": "assembly-1000057527692",
       "title": "메가프로젝트를 넘어 문화도시의 미래를 논하다",
       "date": "2027-01-13",
       "time": "14:00",
@@ -139,5 +139,5 @@
       "url": "https://ampos.nanet.go.kr:7443/seminarList.do#fromDate=20270113&endDate=20270113&searchGubun=search"
     }
   ],
-  "updated": "2027-01-02T14:29:27.077Z"
+  "updated": "2027-01-02T20:00:19.656Z"
 }
